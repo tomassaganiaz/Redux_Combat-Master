@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "bettercombat.mod.mixin",
+  "refmap": "mixins.bettercombatmod.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(INIT)",
+  "minVersion": "0.8",
+  "mixins": [
+    "EnchantmentHelperMixin",
+    "EntityLivingBaseMixin",
+    "EntityPlayerMixin",
+    "EntityPlayerMPMixin",
+    "IEntityLivingBaseMixin"
+  ],
+  "injectors": {
+    "maxShiftBy": 10
+  },
+  "client": [
+    "ItemRendererMixin"
+  ]
+}
